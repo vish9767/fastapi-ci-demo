@@ -10,4 +10,4 @@ client = TestClient(app)
 def test_say_hi():
     response = client.get("/")
     assert response.status_code == 200
-    assert response.json() == {"message": "Hi!"}
+    assert response.json() == {"message": "Hi sandip how are you!"}
