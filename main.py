@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def say_hi():
-    return {"message": "Hi!"}
+    return {"message": "Hi sandip how are you!"}
